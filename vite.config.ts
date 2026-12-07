@@ -29,9 +29,12 @@ export default defineConfig({
           }
           return 'assets/[name]-[hash][extname]'
         },
-        // 将 node_modules 中的依赖（react、react-dom 等）打成单独的 react 包，与业务代码分离
+        // 将 node_modules 依赖与业务代码分离，并把体积最大的 react-dom 单独拆出来
         manualChunks(id) {
           if (id.includes('node_modules')) {
+            if (id.includes('react-dom')) {
+              return 'react-dom'
+            }
             return 'react'
           }
         },
