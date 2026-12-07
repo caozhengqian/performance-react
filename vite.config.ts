@@ -1,6 +1,7 @@
 import react from '@vitejs/plugin-react'
 import { defineConfig } from 'vite'
 import { visualizer } from 'rollup-plugin-visualizer'
+import { compression } from 'vite-plugin-compression2'
 
 // https://vite.dev/config/
 export default defineConfig({
@@ -11,6 +12,11 @@ export default defineConfig({
   plugins: [
     react(),
     visualizer({ open: true }),
+    // 构建产物自动预压缩（保留原文件，同时生成 .gz / .br 副本）
+    compression({
+      algorithms: ['gzip', 'brotliCompress'],
+      threshold: 1024,
+    }),
   ],
   build: {
     rollupOptions: {
