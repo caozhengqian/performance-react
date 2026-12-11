@@ -3,8 +3,13 @@ import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
+import './bootstrap.css'
+
+// 模块被加载/求值时执行（顶层代码），用于判断 App.tsx 是否被加载
+console.log('[test] App.tsx module loaded')
 
 function App() {
+  console.log('App render')
   const [count, setCount] = useState(0)
 
   return (
