@@ -1,13 +1,19 @@
-<!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>performance-react</title>
-  </head>
-  <body>
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <title>合成层隔离演示1</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div id="layer">
+    <button id="btn">触发重排重绘</button>
+    <div id="box">控制元素</div>
+    <div class="ref">内部参照物（受影响）</div>
+  </div>
+  <div id="outside">
+    <div class="ref">外部参照物（不受影响）</div>
+  </div>
+  <script src="main.js"></script>
+</body>
 </html>

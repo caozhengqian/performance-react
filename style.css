@@ -1,0 +1,32 @@
+/* 当前元素：独立成 layer + 隔离重排/重绘 */
+#layer {
+ height: 220px;
+  overflow: hidden;
+  border: 2px solid #4f8cff;
+  padding: 10px;
+
+  will-change: transform;/* 分层 */
+  transform: translateZ(0);   /* 过期兼容老浏览器 */
+}
+
+#box {
+  height: 40px;
+  background: #9b7bff;
+  color: #fff;
+}
+#box.grown {
+  height: 130px;              /* 改尺寸 → 重排 */
+  background: #16a34a;        /* 改颜色 → 重绘 */
+}
+
+.ref { background: #eef1f7; padding: 8px; }
+#box, .ref { margin-bottom: 8px; }
+
+/* 元素外：另一个独立 layer */
+#outside {
+  will-change: transform;/* 分层 */
+  transform: translateZ(0);   /* 过期兼容老浏览器 */
+
+  border: 2px solid #ff8c4f;
+  padding: 10px;
+}
