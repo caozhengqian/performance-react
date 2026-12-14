@@ -1,5 +1,5 @@
 ## V8调试
-1. 安装 jsvu调试和wrk压测
+1. 安装 jsvu调试
    1. jsvu
       1. `npm install jsvu -g`
       2. `export PATH="${HOME}/.jsvu/bin:${PATH}"`
