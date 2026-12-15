@@ -1,7 +1,7 @@
 ## 压力测试
 0. 验证
    1. `node demo.js`
-   2. 打开2333端口和4000端口
+   2. 打开页面`http://localhost:23333/`端口和`http://localhost:4000/`端口
    3. `npm run wrk`
 1. wrk
    1. sudo apt update

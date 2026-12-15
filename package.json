@@ -8,7 +8,7 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "wrk":"wrk -t4 -c10000 -d30s http://127.0.0.1:4000/"
+    "wrk":"wrk -t4 -c10000 -d10s http://127.0.0.1:4000/"
   },
   "dependencies": {
     "@devframes/plugin-terminals--assets": "1.4.0",
