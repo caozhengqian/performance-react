@@ -1,2 +1,2 @@
-## 打包优化
-1. 安装"rollup-plugin-visualizer"
+## 验证
+1. 使用picture和source
