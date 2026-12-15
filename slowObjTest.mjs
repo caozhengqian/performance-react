@@ -1,12 +1,10 @@
-// 运行方式：node --allow-natives-syntax slowObjTest.js
+// 运行方式：node --allow-natives-syntax slowObjTest.mjs
 // --allow-natives-syntax 用于启用 %HasFastProperties，验证对象是快对象还是慢对象。
 //
 // 背景：V8 中对象属性有两种存储方式——
 //   快属性(Fast Properties)：属性存于对象内联槽 / 属性数组中，靠隐藏类(Map)快速定位；
 //   慢属性(Slow Properties)：对象转为字典模式(Dictionary)，属性存在哈希表里，查找更慢。
 //   删除非末尾属性、属性数量过多等都会触发对象转为字典模式。
-
-'use strict';
 
 const N = 5e6;
 

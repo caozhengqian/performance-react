@@ -1,4 +1,7 @@
 ## V8调试
+0. 执行
+   1. 对象在内存中是相等的`node --allow-natives-syntax obj.mjs `
+   2. 快慢对象`node --allow-natives-syntax slowObjTest.mjs `
 1. 安装 jsvu调试
    1. jsvu
       1. `npm install jsvu -g`
@@ -21,6 +24,6 @@
    3. v8不能执行`node --print-ast demo.js`就用`v8-debug --print-ast demo.js`
 4. 运行`node --allow-natives-syntax obj.js `
 5. 例子“快慢对象”
-   1. node --allow-natives-syntax slowObjtest.js 
+   1. node --allow-natives-syntax slowObjTest.js 
    2. 对象避免大量修改，可用map代替
 6. 
