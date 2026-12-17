@@ -1,12 +1,24 @@
+
+#wrapper {
+  width:1200px;
+  height: 900px;
+  border: red 2px solid;
+}
+#wrapper-div{
+  background-color: burlywood;
+    width:200px;
+  height: 200px;
+}
 /* 当前元素：独立成 layer + 隔离重排/重绘 */
 #layer {
+    will-change: transform;/* 分层 */
+  transform: translateZ(0);   /* 过期兼容老浏览器 */
  height: 220px;
   overflow: hidden;
   border: 2px solid #4f8cff;
   padding: 10px;
 
-  will-change: transform;/* 分层 */
-  transform: translateZ(0);   /* 过期兼容老浏览器 */
+
 }
 
 #box {

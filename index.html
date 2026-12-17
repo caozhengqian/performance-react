@@ -2,17 +2,24 @@
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8" />
-  <title>合成层隔离演示1</title>
+  <title>合成层隔离演示</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <div id="layer">
-    <button id="btn">触发重排重绘</button>
-    <div id="box">控制元素</div>
-    <div class="ref">内部参照物（受影响）</div>
-  </div>
-  <div id="outside">
-    <div class="ref">外部参照物（不受影响）</div>
+  <div id="wrapper">
+      <div id="wrapper-div">
+        <button id="wrapper-btn">改变最外层的宽高</button>
+        <div>合成层隔离演示1</div>
+        <div>当前元素：独立成 layer + 隔离重排/重绘</div>
+      </div>
+    <div id="layer">
+      <button id="btn">触发重排重绘</button>
+      <div id="box">控制元素</div>
+      <div class="ref">内部参照物（受影响）</div>
+    </div>
+    <div id="outside">
+      <div class="ref">外部参照物（不受影响）</div>
+    </div>
   </div>
   <script src="main.js"></script>
 </body>
