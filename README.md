@@ -29,5 +29,7 @@
       285923个请求，实际运行30.07s，所有请求累计读取38.72MB
       Socket errors: connect 0, read 622, write 0, timeout 91
                 0连接失败，  622读取出错，0写入失败，91个请求超时
-   2. Stdev 要与Avg一起看，要远远小于Avg
-   3. +/- Stdev：较好（80% 以上），中等水平（60%–80%），较低水平（低于 60%）
+      Requests/sec:     99.67  平均QPS/TPS
+      Transfer/sec:    261.63KB 每秒传输数据量
+   1. Stdev 要与Avg一起看，要远远小于Avg
+   2. +/- Stdev：较好（80% 以上），中等水平（60%–80%），较低水平（低于 60%）
