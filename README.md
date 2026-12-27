@@ -19,12 +19,15 @@
    5. 例子：`wrk -t12 -c400 -d30s http://127.0.0.1:4000/`
    6. package.json增加`"wrk":"wrk -t4 -c10000 -d30s http://127.0.0.1:4000/"`
 4. wrk测试结果：
-   1. AVG 平均值-每次测试的平均值（QPS：AVG的Req/Sec）
-   2. Stdev标准偏差-结果的离散程度，越高说明越不稳定
-   3. Max最大值-最大的一次结果
-   4. +/-Stdev 正负一个标准差占比-结果的离散程度，越大越不稳定
-   5.   Thread Stats   Avg      Stdev     Max   +/- Stdev
-          Latency   281.43ms   68.44ms 659.14ms   88.17%
-           Req/Sec   2.57k(QPS)     1.69k    6.41k    59.04%
-  285923 requests in 30.07s, 38.72MB read
-  Socket errors: connect 0, read 622, write 0, timeout 91
+   1. Thread Stats   Avg               Stdev             Max       +/- Stdev
+      Latency       281.43ms          68.44ms          659.14ms     88.17%
+               所有请求的平均响应时间 离散越高越不稳定  最慢的一个请求  离散程度
+      Req/Sec      2.57k(QPS)         1.69k            6.41k        59.04%
+              每个线程每秒完成请求数   单线程QPS波动  单线程在某一秒   采样点落在平均值
+                                                    内最高请求数。   ± 个标准差内
+      285923 requests in 30.07s, 38.72MB read
+      285923个请求，实际运行30.07s，所有请求累计读取38.72MB
+      Socket errors: connect 0, read 622, write 0, timeout 91
+                0连接失败，  622读取出错，0写入失败，91个请求超时
+   2. Stdev 要与Avg一起看，要远远小于Avg
+   3. +/- Stdev：较好（80% 以上），中等水平（60%–80%），较低水平（低于 60%）

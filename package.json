@@ -12,6 +12,7 @@
   },
   "dependencies": {
     "@devframes/plugin-terminals--assets": "1.4.0",
+    "memeye": "^1.0.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   },
