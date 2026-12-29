@@ -22,8 +22,9 @@
    1. node能执行`node --allow-natives-syntax demo.js`
    2. node不能执行`node --trace-opt-verbose demo.js`就用`v8 --trace-opt-verbose demo.js`
    3. v8不能执行`node --print-ast demo.js`就用`v8-debug --print-ast demo.js`
-4. 运行`node --allow-natives-syntax obj.js `
+4. 运行`node --allow-natives-syntax obj.mjs `
 5. 例子“快慢对象”
-   1. node --allow-natives-syntax slowObjTest.js 
-   2. 对象避免大量修改，可用map代替
+   1. v8 --allow-natives-syntax slowObjTest.mjs
+   2. node --allow-natives-syntax slowObjTest.mjs
+   3. 对象避免大量修改，可用map代替
 6. 
