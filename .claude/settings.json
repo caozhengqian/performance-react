@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(//home/caozhengqian/workspace/performance-dawei-admin/src/layout/menu/**)"
+    ]
+  }
+}
