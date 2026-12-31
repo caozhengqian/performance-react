@@ -19,37 +19,9 @@ const router = createHashRouter([
                 element: <Dashboard />,
             },
             {
-                path: '/userList',
-                element: lazyLoad(lazy(() => import('../views/user'))),
-            },
-            {
-                path: '/deptList',
-                element: lazyLoad(lazy(() => import('../views/dept'))),
-            },
-            {
-                path: '/menuList',
-                element: lazyLoad(lazy(() => import('../views/menu'))),
-            },
-            {
-                path: '/roleList',
-                element: lazyLoad(lazy(() => import('../views/role'))),
-            },
-            {
-                path: '/source',
-                element: lazyLoad(lazy(() => import('../views/source'))),
-            },
-            {
-                path: '/monitor',
-                element: lazyLoad(lazy(() => import('../views/monitor'))),
-            },
-            {
-                path: '/trapAI',
-                element: lazyLoad(lazy(() => import('../views/trapAI'))),
-            },
-            {
-                path: '/captureAI',
-                element: lazyLoad(lazy(() => import('../views/captureAI'))),
-            },
+                path: '/yuanzi',
+                element: lazyLoad(lazy(() => import('../views/reactPerformance/yuanzi'))),
+            }
         ],
     },
     { path: '/', element: <Navigate to="/welcome" /> },
