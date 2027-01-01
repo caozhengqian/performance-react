@@ -15,23 +15,27 @@ export default function YuanZi() {
         <div className="p-5 bg-[var(--dark-bg-color)] text-[var(--dark-color)]">
             <h2 className="mb-4">原子化状态管理</h2>
 
-            <div className="mb-4 flex items-center gap-3">
+            <div className="mb-4 flex items-center gap-4 rounded-lg bg-[var(--dark-card-bg-color)] p-4">
+                <span className="w-36 shrink-0">react组件</span>
                 <CountReact count={count} />
                 <Button type="primary" onClick={() => setCount((c) => c + 1)}>
-                    React +1
+                    count +1
                 </Button>
             </div>
 
-            <div className="mb-4 flex items-center gap-3">
+            <div className="mb-4 flex items-center gap-4 rounded-lg bg-[var(--dark-card-bg-color)] p-4">
+                <span className="w-36 shrink-0">与menu共用store</span>
                 <CountZustand />
                 <Button type="primary" onClick={increment}>
-                    与menu菜单公用Store +1
+                    count +1
                 </Button>
             </div>
-            <div className="flex items-center gap-3">
+
+            <div className="flex items-center gap-4 rounded-lg bg-[var(--dark-card-bg-color)] p-4">
+                <span className="w-36 shrink-0">单独store文件</span>
                 <Count />
                 <Button type="primary" onClick={incrementCount}>
-                    独立Store +1
+                    count +1
                 </Button>
             </div>
             

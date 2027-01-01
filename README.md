@@ -1,9 +1,9 @@
-## 11-原子化更新
-1. layout/menu.tsx
-```tsx
-    const { collapsed, currentMenu, setCurrentMenu } = useStore();//非原子化
-    // const collapsed = useStore((state) => state.collapsed);//原子化
-    // const currentMenu = useStore((state) => state.currentMenu);//原子化
-    // const setCurrentMenu = useStore((state) => state.setCurrentMenu);//原子化
-```
-2. 点击"CountZustand 展示的值",左侧menu更新（非原子化），改为原子化就不更新了
+## 12-Memo、useMemo、useCallback
+1. Memo
+   1. 子组件引用父组件的值，要使用Memo，避免多次渲染
+2. useMemo
+   1. 缓存复杂计算
+   2. 缓存依赖多个值的计算结果
+   3. <div>count()</div>,需要缓存
+3. useCallback
+   1. 缓存方法，方法传给子组件会让Memo失效

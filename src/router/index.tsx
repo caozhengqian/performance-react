@@ -21,6 +21,10 @@ const router = createHashRouter([
             {
                 path: '/yuanzi',
                 element: lazyLoad(lazy(() => import('../views/reactPerformance/yuanzi'))),
+            },
+            {
+                path: '/Memo',
+                element: lazyLoad(lazy(() => import('../views/reactPerformance/Memo'))),
             }
         ],
     },
