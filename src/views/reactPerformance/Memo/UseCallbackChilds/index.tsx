@@ -6,7 +6,7 @@ export default function UseCallbackChilds() {
     const changeValue = useCallback((e: React.ChangeEvent<HTMLInputElement>) => {
         setInput(e.target.value);
     }, []);
-    const [user, setUser] = useState({
+    const [user] = useState({
         name: 'dawei',
         age: 18,
     });
